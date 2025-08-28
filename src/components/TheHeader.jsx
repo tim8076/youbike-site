@@ -72,7 +72,7 @@ export default function TheHeader() {
         </div>
       </header>
       { isMenuOpen && (
-        <div className="lg:hidden bg-primary p-8 fixed top-[69px] start-0 bottom-0 end-0 md:top-[99px]">
+        <div className="z-1000 lg:hidden bg-primary p-8 fixed top-[69px] start-0 bottom-0 end-0 md:top-[99px]">
           <ul className='text-light text-lg'>
             { links.map(link => (
               <li className='mb-8 font-medium'
