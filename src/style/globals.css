@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@100..900&display=swap');
+@import "tailwindcss";
+
+:root {
+  --primary: #B5CC22;
+  --primary-100: #677510;
+  --light: #fff;
+  --gray: #323232;
+  --gray-100: #F6F6F6;
+  --gray-200: #EBEBEB;
+  --gray-300: #AEAEAE;
+}
+
+@theme inline {
+  --color-primary: var(--primary);
+  --color-primary-100: var(--primary-100);
+  --color-light: var(--light);
+  --color-gray: var(--gray);
+  --color-gray-100: var(--gray-100);
+  --color-gray-200: var(--gray-200);
+  --color-gray-300: var(--gray-300);
+}
+
+@layer base {
+  body {
+    background: var(--light);
+    color: var(--gray);
+    font-family: "Noto Sans TC", Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+    font-size: 1rem;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    letter-spacing: 0.18em;
+    font-weight: 700;
+  }
+}
+
+.container {
+  margin: 0 auto;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  margin-left: -15px;
+  margin-right: -15px;
+}
