@@ -61,6 +61,7 @@ export default function InfoPanel({ data }) {
             />
             <Image src={IconSearch}
               className='absolute end-4 top-[10px] md:end-6 w-[18px] h-[18px] md:top-[16px]'
+              alt="iconSearch"
             />
           </div>
           { (isSearchInputOpen && searchArea) && (
@@ -158,7 +159,7 @@ export default function InfoPanel({ data }) {
           </div>
         </div>
         <div className="hidden md:block md:1/2 lg:w-2/5 md:pr-18">
-          <Image src={ImageBike} />
+          <Image src={ImageBike} alt="imageBike"/>
         </div>
       </div>
       <div className="overflow-x-auto rounded-lg border border-gray-300">
